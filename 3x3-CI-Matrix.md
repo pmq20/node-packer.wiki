@@ -1,0 +1,3 @@
+- master CI： 从 FS 读取的 node 官方测试及简单的 coffeescript 构建流程保证
+- RAM Test： 从 内存 读取的 node 官方测试
+- Black-box Test： 下载 Latest Stable 二进制格式分发的编译器并进行简单的 coffeescript 构建流程保证
