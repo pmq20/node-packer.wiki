@@ -1,1 +1,3 @@
-You are welcome to add Chinese and English translations. Please feel free to edit the pages.
+Node.js Compiler: Compiling your Node.js application into a single executable.
+
+Please edit and add Chinese and English translations. Thank you for your contributions!
